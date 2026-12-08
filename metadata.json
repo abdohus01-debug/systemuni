@@ -1,0 +1,6 @@
+{
+  "name": "Alderbrook CourseReg",
+  "description": "Student Course Registration System for Alderbrook University featuring conflict-free course enrollment, weekly timetables, and administrator capacity management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
